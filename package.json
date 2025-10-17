@@ -1,0 +1,39 @@
+{
+  "name": "climate-change-impact-predictor",
+  "version": "1.0.0",
+  "description": "ML-powered crop yield prediction based on climate data",
+  "main": "src/app.py",
+  "scripts": {
+    "start": "python src/app.py",
+    "train": "python src/train_model.py",
+    "generate-data": "python src/data_generator.py",
+    "build": "echo 'Build completed - Python application ready'",
+    "test": "python -m pytest tests/ -v",
+    "dev": "FLASK_ENV=development python src/app.py",
+    "lint": "flake8 src/ --max-line-length=88"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/climate-change-impact-predictor.git"
+  },
+  "keywords": [
+    "machine-learning",
+    "climate-change",
+    "agriculture",
+    "tensorflow",
+    "flask",
+    "python",
+    "data-science"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/your-username/climate-change-impact-predictor/issues"
+  },
+  "homepage": "https://github.com/your-username/climate-change-impact-predictor#readme",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
